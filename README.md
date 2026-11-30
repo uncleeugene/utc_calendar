@@ -26,8 +26,13 @@ navigation buttons, loading events and what happens on a tap.
 
 ```yaml
 dependencies:
-  utc_calendar: ^1.0.0
+  utc_calendar: ^2.0.0
 ```
+
+Version 2 is built on [`material_ui`](https://pub.dev/packages/material_ui),
+Flutter's Material library since 3.47, and needs it in your app. If your app
+still imports the deprecated `package:flutter/material.dart`, use
+`utc_calendar: ^1.0.0` until you migrate; the two versions have the same API.
 
 ```dart
 import 'package:utc_calendar/utc_calendar.dart';

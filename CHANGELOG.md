@@ -1,3 +1,11 @@
+## 2.0.0
+
+- **Breaking:** uses `package:material_ui` instead of the deprecated
+  `package:flutter/material.dart`, and needs Flutter 3.47 or later. The grid
+  reads its theme from `material_ui`'s `MaterialApp`; apps still on
+  `package:flutter/material.dart` should stay on 1.x until they migrate.
+- No changes to the API or the look.
+
 ## 1.0.0
 
 First release.

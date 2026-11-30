@@ -2,7 +2,7 @@ name: utc_calendar
 description: >-
   A Flutter calendar grid for UTC events: month, week, three-day, day and
   schedule views, with overlapping layout, paging, pinch zoom and moving events.
-version: 1.0.0
+version: 2.0.0
 repository: https://github.com/uncleeugene/utc_calendar
 issue_tracker: https://github.com/uncleeugene/utc_calendar/issues
 screenshots:
@@ -22,12 +22,13 @@ topics:
 
 environment:
   sdk: ^3.13.1
-  flutter: ">=3.22.0"
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
   intl: ^0.20.3
+  material_ui: ^1.11.1
 
 dev_dependencies:
   flutter_test:
